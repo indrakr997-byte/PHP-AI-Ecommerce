@@ -1,0 +1,15 @@
+# --- Zaroori Files Jo Upload Nahi Karni Hain ---
+
+# 1. Database Credentials (Security Risk!)
+config/db.php
+
+# 2. Python Virtual Environment (Bada aur unnecessary folder)
+venv/
+
+# 3. Trained AI Model Files (Badi aur locally generated files)
+recommender_api/*.pkl
+recommender_api/__pycache__/
+
+# 4. Operating System ya IDE ki temporary files
+.DS_Store
+Thumbs.db
